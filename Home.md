@@ -1,6 +1,6 @@
 Welcome to the The-UOEX-Loot-Library wiki!
 
-This wiki contains unofficial information about loot drops, collections and events on the private Ultima Online shard Excelsior [www.UOEX.net](http://www.uoex.net/).
+This wiki contains unofficial information about loot drops, collections and events on the private Ultima Online  Shard<br>Excelsior [www.UOEX.net](http://www.uoex.net/).
 
 These lists were created by gleaning information from my personal notes, item sale listings, in-game displays and player museums, and are guaranteed to be either incomplete or inaccurate.
 
