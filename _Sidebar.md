@@ -5,5 +5,5 @@
 - [[Player Run Events, Gifts and Rewards]]<br>
 - [[Shard Events, Gifts and Rewards]]<br>
 - [[Shard Holidays, Gifts and Rewards]]<br>
-- Shard Memorials, Gifts and Rewards
-- Shard Mini Games<br>
+- [[Shard Memorials, Gifts and Rewards]]
+- [[Shard Mini Games]]<br>
