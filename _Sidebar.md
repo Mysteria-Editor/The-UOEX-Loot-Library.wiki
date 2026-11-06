@@ -1,7 +1,8 @@
 - [Collections](Collections)<br>
   - [Exotic Tree Collection](Exotic Tree Collection)<br>
   - [Floral Collections](Floral Collections)<br>
-- Player Run Events, Gifts and Rewards<br>
+  - [My Little Pony Collection](My Little Pony Collection)<br>
+- [Player Run Events, Gifts and Rewards](Player Run Events, Gifts and Reward)<br>
 - Shard Events, Gifts and Rewards<br>
 - Shard Holidays, Gifts and Rewards<br>
 - Shard Mini Games<br>
